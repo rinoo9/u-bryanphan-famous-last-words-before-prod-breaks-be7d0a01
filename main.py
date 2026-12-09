@@ -1,7 +1,12 @@
+"""Famous Last Words Before Prod Breaks — round 2 entry.
+
+A one-liner for the make.fun bounty: the last confident sentence a
+developer says right before production falls over — spoken as if the
+rollback plan were a real plan, which it is not.
+"""
+
 import os
 
-# Famous last words before prod breaks: a "reversible" migration
-# that can only be undone by retyping 40,000 rows by hand.
 ENTRY = "Don't worry, the migration is reversible — I just have to retype all 40,000 rows by hand."
 
 
