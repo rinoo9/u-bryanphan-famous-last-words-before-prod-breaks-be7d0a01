@@ -4,8 +4,4 @@
 
 # Famous Last Words Before Prod Breaks
 
-A one-line entry for the make.fun bounty "Famous Last Words Before Prod Breaks".
-
-Entry: "Don't worry, the migration is reversible — I just have to retype all 40,000 rows by hand."
-
-Run `python3 main.py` to write the entry to `entry.txt` in the output directory.
+My make.fun entry: one famous last word spoken with total confidence right before prod breaks.
